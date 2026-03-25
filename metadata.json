@@ -1,0 +1,6 @@
+{
+  "name": "H5P Porter",
+  "description": "A static H5P workbench for importing, validating, previewing, and exporting content to HTML and SCORM.",
+  "author": "Ravindra Sah",
+  "requestFramePermissions": []
+}

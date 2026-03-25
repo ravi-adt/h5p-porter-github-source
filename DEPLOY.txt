@@ -1,0 +1,9 @@
+H5P Porter Source Archive
+
+Use this archive for GitHub/source-based hosting, not for drag-and-drop static deploys.
+
+Netlify source builds are configured through netlify.toml:
+- Build command: npm run build
+- Publish directory: dist
+
+For manual static uploads, use releases/h5p-porter-static.zip instead.

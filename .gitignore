@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+public/libraries/
+public/h5p-player/
+public/shared-library-manifest.json
+releases/
+.tmp-html-export.zip
